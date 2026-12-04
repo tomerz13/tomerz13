@@ -5,13 +5,15 @@
 
 ### 🛠️ Tech Stack & Tools
 
+### 🛠️ Tech Stack & Tools
+
 | 🐍 Programming & Machine Learning | 📊 Databases & BI | ⚙️ Tools & Environments |
 | :---: | :---: | :---: |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/><br>Python | <img src="https://github.com/user-attachments/assets/a6b42975-f823-412d-814b-c4301ccfb55b" width="45" height="45" alt="Microsoft SQL Server 2025"/><br>Microsoft SQL Server | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="45" height="45"/><br>Jupyter Notebook |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45"/><br>Pandas | <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="45" height="45"/><br>Power BI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45"/><br>Git |
 | <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45" height="45"/><br>Scikit-Learn | <img src="https://img.icons8.com/color/48/000000/tableau-software.png" width="45" height="45"/><br>Tableau | <img src="https://img.icons8.com/ios-glyphs/60/ffffff/github.png" width="45" height="45"/><br>GitHub |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45"/><br>NumPy | <img src="https://img.icons8.com/color/48/000000/ms-excel.png" width="45" height="45"/><br>Excel | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45"/><br>VS Code |
-
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="45" height="45" alt="R"/><br>R | | |
 ### 🎓 Education & Academic Background
 
 <table>
